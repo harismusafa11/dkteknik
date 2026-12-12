@@ -4,7 +4,7 @@ export const SITE_INFO = {
   foundedYear: 2015,
   whatsappRaw: "085222988400",
   whatsappDisplay: "085222988400",
-  whatsappIntl: "628522988400",
+  whatsappIntl: "6285222988400",
   email: "support@dkteknikid.com",
   instagramUrl: "https://www.instagram.com/dk_teknik_penangkal_petir_cctv/",
   instagramHandle: "@dk_teknik_penangkal_petir_cctv",
