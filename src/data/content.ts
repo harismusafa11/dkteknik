@@ -3,7 +3,7 @@ export const SITE_INFO = {
   tagline: "Spesialis Penangkal Petir dan Instalasi CCTV",
   foundedYear: 2015,
   whatsappRaw: "085222988400",
-  whatsappDisplay: "0852-2298-8400",
+  whatsappDisplay: "085222988400",
   whatsappIntl: "628522988400",
   email: "support@dkteknikid.com",
   instagramUrl: "https://www.instagram.com/dk_teknik_penangkal_petir_cctv/",
