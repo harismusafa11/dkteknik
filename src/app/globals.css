@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --brand-navy: #001e48;
+  --brand-blue: #0b3d78;
+  --brand-slate-dark: #071429;
+  --brand-gold: #fdaf00;
+  --brand-gold-hover: #e39d00;
+  --surface-canvas: #f7f9fc;
+  --surface-white: #ffffff;
+  --ink-primary: #0b192c;
+  --ink-secondary: #334155;
+  --border-subtle: #dbe3ee;
+}
+
+@theme inline {
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
+
+/* High-contrast keyboard focus indicator (WCAG 2.4.7 / Antislop R-32) */
+:focus-visible {
+  outline: 3px solid var(--brand-gold);
+  outline-offset: 3px;
+}
+
+/* Respect user reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Fluid editorial display scale */
+.heading-hero {
+  font-size: clamp(2.15rem, 4.6vw, 4.15rem);
+  line-height: 1.07;
+  letter-spacing: -0.025em;
+}
+
+.heading-section {
+  font-size: clamp(1.75rem, 3.1vw, 2.85rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.heading-sub {
+  font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
