@@ -31,5 +31,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# archived raw client photos
+# archived raw client photos & deploy zips
 /_arsip_foto_mentah/
+*.zip

@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE_INFO } from "@/data/content";
 
+export const dynamic = "force-static";
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: `${SITE_INFO.brandName} - ${SITE_INFO.tagline}`,
