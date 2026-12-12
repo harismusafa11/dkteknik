@@ -15,7 +15,6 @@ const SERVICE_OPTIONS = [
   "Penangkal Petir Konvensional (Splitzen)",
   "Penangkal Petir Elektrostatis (Radius)",
   "Grounding & Uji Earth Tester",
-  "Sertifikasi / Uji Riksa Disnaker",
   "Paket CCTV 2 / 4 Channel",
   "Paket CCTV 8 / 16 Channel",
   "CCTV Wireless / Perbaikan CCTV",

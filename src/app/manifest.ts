@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${SITE_INFO.brandName} - ${SITE_INFO.tagline}`,
     short_name: SITE_INFO.brandName,
     description:
-      "Spesialis jasa pemasangan penangkal petir standar SNI, sistem grounding uji Earth Tester, Uji Riksa Disnaker, dan instalasi CCTV di Indonesia.",
+      "Spesialis jasa pemasangan penangkal petir standar SNI, sistem grounding uji Earth Tester, dan instalasi CCTV di Indonesia.",
     start_url: "/",
     display: "browser",
     background_color: "#f7f9fc",

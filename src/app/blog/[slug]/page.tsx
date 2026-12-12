@@ -231,8 +231,7 @@ export default async function BlogDetailPage({ params }: PageProps) {
                   </h2>
                   <p className="mt-2.5 text-sm text-slate-200 leading-relaxed">
                     Diskusikan kebutuhan penangkal petir konvensional/elektrostatis, perbaikan
-                    grounding, Uji Riksa Disnaker, atau paket CCTV di {post.city} langsung
-                    dengan teknisi DK TEKNIK.
+                    grounding, atau paket CCTV di {post.city} langsung dengan teknisi DK TEKNIK.
                   </p>
                   <a
                     href={waHref}

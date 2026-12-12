@@ -55,7 +55,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
     id: "petir",
     tabLabel: "Penangkal Petir & Grounding",
     code: "DIVISI 01",
-    title: "Proteksi Petir Eksternal, Sistem Grounding & Uji Riksa Disnaker",
+    title: "Proteksi Petir Eksternal, Sistem Grounding & Earth Tester",
     summary:
       "Perancangan dan pemasangan proteksi sambaran petir standar SNI untuk rumah tinggal, ruko, gedung bertingkat, gudang, hingga pabrik di seluruh Indonesia, dilengkapi pengukuran tahanan tanah terukur.",
     image: "/images/kurn-r150.webp",
@@ -85,10 +85,6 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       {
         name: "Bongkar Pasang Tiang / Tower Penangkal Petir",
         detail: "Pemasangan pipa galvanis, tiang monopole, hingga kawat seling penguat sesuai elevasi atap bangunan.",
-      },
-      {
-        name: "Pengurusan Sertifikasi / Uji Riksa Disnaker",
-        detail: "Pendampingan dokumen kelayakan operasi K3 instalasi penyalur petir sesuai regulasi Dinas Tenaga Kerja.",
       },
     ],
     ctaText: "Konsultasi Penangkal Petir via WhatsApp",
@@ -171,10 +167,10 @@ export const LIGHTNING_COMPARISON = [
       "Cakupan perlindungan radius luas untuk satu kawasan bangunan",
       "Tiang penyangga galvanis / tower dilengkapi kawat seling kuat",
       "Bak kontrol grounding & pengukuran Earth Tester sesuai standar SNI",
-      "Dapat dilengkapi pengurusan Sertifikasi / Uji Riksa Disnaker",
+      "Garansi pengerjaan dan pemeriksaan instalasi menyeluruh",
     ],
     whatsappMessage:
-      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nSaya ingin berkonsultasi mengenai pemasangan Penangkal Petir Elektrostatis (Radius) beserta pengurusan Uji Riksa Disnaker. Terima kasih.",
+      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nSaya ingin berkonsultasi mengenai pemasangan Penangkal Petir Elektrostatis (Radius) standar SNI. Terima kasih.",
   },
 ] as const;
 
@@ -250,7 +246,7 @@ export const WORK_PROCESS_STEPS = [
     step: "05",
     title: "Uji Earth Tester, Setting Online & Garansi",
     detail:
-      "Kami mengukur nilai tahanan tanah dengan Earth Tester di hadapan Anda, menguji pantauan CCTV di HP/PC, menyerahkan garansi, serta membantu Uji Riksa Disnaker bila diperlukan.",
+      "Kami mengukur nilai tahanan tanah dengan Earth Tester di hadapan Anda, menguji pantauan CCTV di HP/PC, serta menyerahkan garansi pekerjaan.",
   },
 ] as const;
 
@@ -484,11 +480,6 @@ export const TECHNICAL_FAQS = [
     question: "Berapa nilai tahanan grounding yang aman dan bagaimana cara membuktikannya?",
     answer:
       "Standar keamanan instalasi penangkal petir (SNI) mensyaratkan nilai resistansi tanah di bawah 5 Ohm, dan makin kecil nilainya (di bawah 2 Ohm atau mendekati 1 Ohm) penyaluran arus petir makin aman. Setiap pekerjaan DK TEKNIK selalu diukur langsung di lokasi memakai alat Digital Earth Tester sehingga angkanya dapat Anda saksikan sendiri.",
-  },
-  {
-    question: "Apakah DK TEKNIK bisa membantu pengurusan sertifikasi Uji Riksa Disnaker?",
-    answer:
-      "Ya. Kami melayani pengurusan sertifikasi dan Uji Riksa kelayakan instalasi penyalur petir dari Dinas Tenaga Kerja (Disnaker) untuk kebutuhan kepatuhan K3 pabrik, gedung perkantoran, sekolah, maupun fasilitas publik.",
   },
   {
     question: "Apakah CCTV yang dipasang bisa dipantau dari HP walaupun saya sedang di luar kota?",

@@ -76,7 +76,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Pemasangan Penangkal Petir Konvensional (Splitzen tembaga) untuk rumah tinggal, ruko, dan musala di Pemalang.",
           "Pemasangan Penangkal Petir Elektrostatis Radius (Kurn, Viking, Thomas, Flash Vectron) untuk gedung, pabrik, dan gudang.",
           "Pembuatan dan perbaikan sistem grounding dengan bukti ukur Digital Earth Tester di lokasi proyek.",
-          "Pengurusan Sertifikasi dan Uji Riksa Disnaker untuk kepatuhan K3 fasilitas komersial dan industri.",
+          "Pengukuran tahanan tanah menggunakan Digital Earth Tester sesuai standar SNI.",
           "Instalasi Paket CCTV 2, 4, 8, hingga 16 Channel (Hikvision, Dahua, Ezviz, HiLook) beserta setting pantauan HP dan PC."
         ],
       },
@@ -168,7 +168,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Spesialis Penangkal Petir Kajen & Sekitarnya (Kab. Pekalongan)",
     metaTitle: "Jasa Penangkal Petir Kajen Pekalongan & Pasang CCTV",
     metaDescription:
-      "Jasa pasang penangkal petir Kajen, Bojong, Kesesi, Karanganyar & instalasi CCTV standar SNI. Layanan Uji Riksa Disnaker & garansi resmi.",
+      "Jasa pasang penangkal petir Kajen, Bojong, Kesesi, Karanganyar & instalasi CCTV standar SNI. Uji Earth Tester terukur & garansi resmi.",
     keywords: [
       "spesialis penangkal petir Kajen",
       "jasa penangkal petir Kajen",
@@ -199,14 +199,14 @@ export const BLOG_POSTS: BlogPost[] = [
           "Pemasangan Penangkal Petir Elektrostatis radius luas untuk gedung instansi, rumah sakit, dan kampus di Kajen.",
           "Pemasangan Splitzen tembaga konvensional untuk perumahan dan ruko sekitar Alun-Alun Kajen hingga Bojong.",
           "Bongkar pasang tiang dan maintenance sistem penyalur petir lama yang sudah turun performa groundingnya.",
-          "Pendampingan Uji Riksa / Sertifikasi Disnaker serta instalasi CCTV 2 hingga 16 channel."
+          "Pemasangan dan perbaikan sistem grounding terukur serta instalasi CCTV 2 hingga 16 channel."
         ],
       },
     ],
     localFaq: [
       {
-        q: "Apakah DK TEKNIK melayani pengurusan Uji Riksa Disnaker untuk gedung di Kajen?",
-        a: "Ya. Kami membantu mulai dari pengecekan fisik, perbaikan nilai grounding agar memenuhi standar SNI, hingga kelengkapan sertifikasi Uji Riksa Disnaker.",
+        q: "Apakah DK TEKNIK melayani perbaikan penangkal petir dan grounding lama di Kajen?",
+        a: "Ya. Kami membantu mulai dari pengecekan fisik, perbaikan jalur konduktor, hingga perbaikan nilai grounding dengan uji Digital Earth Tester sesuai standar SNI.",
       },
     ],
     whatsappText:
@@ -222,14 +222,14 @@ export const BLOG_POSTS: BlogPost[] = [
     lat: -6.9147,
     lng: 109.7313,
     title: "Spesialis Penangkal Petir Batang & Kawasan Industri KITB",
-    metaTitle: "Kontraktor Penangkal Petir Batang & KITB SNI Disnaker",
+    metaTitle: "Kontraktor Penangkal Petir Batang & KITB Standar SNI",
     metaDescription:
-      "Kontraktor penangkal petir Batang & KITB Gringsing. Pemasangan elektrostatis radius, grounding Earth Tester, Uji Riksa Disnaker, dan CCTV.",
+      "Kontraktor penangkal petir Batang & KITB Gringsing. Pemasangan elektrostatis radius, grounding Earth Tester, dan CCTV profesional.",
     keywords: [
       "spesialis penangkal petir Batang",
       "kontraktor penangkal petir KITB Batang",
       "jasa pasang penangkal petir Batang",
-      "uji riksa disnaker Batang",
+      "perbaikan grounding Batang",
       "pasang CCTV pabrik Batang",
     ],
     excerpt:
@@ -254,7 +254,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           "Instalasi Penangkal Petir Elektrostatis (Radius) dengan tiang galvanis dan kawat seling kokoh.",
           "Pembuatan bak kontrol grounding dan verifikasi resistansi menggunakan Digital Earth Tester.",
-          "Pengurusan Sertifikasi dan Uji Riksa Disnaker sesuai regulasi K3 pabrik dan gudang.",
+          "Pengukuran tahanan tanah Digital Earth Tester dan perbaikan grounding pabrik serta gudang.",
           "Pemasangan CCTV 8 hingga 16 Channel (IP Camera / Analog HD), Access Door, dan sistem keamanan perimeter."
         ],
       },
@@ -266,7 +266,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     whatsappText:
-      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nKami membutuhkan penawaran pemasangan penangkal petir / Uji Riksa Disnaker / instalasi CCTV untuk lokasi di Kabupaten Batang. Terima kasih.",
+      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nKami membutuhkan penawaran pemasangan penangkal petir / grounding / instalasi CCTV untuk lokasi di Kabupaten Batang. Terima kasih.",
   },
   {
     slug: "spesialis-penangkal-petir-tegal-brebes",
@@ -335,16 +335,16 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Spesialis Penangkal Petir Semarang & Kawasan Industri Kendal (KIK)",
     metaTitle: "Kontraktor Penangkal Petir Semarang & KIK Kendal",
     metaDescription:
-      "Kontraktor penangkal petir Semarang, Ungaran, dan Kawasan Industri Kendal (KIK). Elektrostatis radius, uji Earth Tester, Disnaker & CCTV.",
+      "Kontraktor penangkal petir Semarang, Ungaran, dan Kawasan Industri Kendal (KIK). Elektrostatis radius, uji Earth Tester & CCTV.",
     keywords: [
       "spesialis penangkal petir Semarang",
       "kontraktor penangkal petir Kendal KIK",
       "jasa pasang penangkal petir Semarang",
-      "sertifikasi disnaker penangkal petir Semarang",
+      "perbaikan grounding Semarang",
       "instalasi CCTV Semarang",
     ],
     excerpt:
-      "Layanan instalasi penangkal petir elektrostatis, sistem pembumian terukur, sertifikasi Disnaker, dan instalasi CCTV untuk gedung bertingkat dan pabrik di Semarang, Kendal, hingga Ungaran.",
+      "Layanan instalasi penangkal petir elektrostatis, sistem pembumian terukur, uji Earth Tester, dan instalasi CCTV untuk gedung bertingkat dan pabrik di Semarang, Kendal, hingga Ungaran.",
     publishedAt: "2026-12-09",
     readTime: "5 menit baca",
     coverImage: "/images/earth-tester-068.webp",
@@ -365,7 +365,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           "Pemasangan Penangkal Petir Elektrostatis merk original (Kurn, Viking, Thomas, Flash Vectron) dan Konvensional Splitzen.",
           "Pembuatan sistem grounding baru dan perbaikan resistansi tanah hingga di bawah standar SNI (dibuktikan langsung dengan Earth Tester).",
-          "Pendampingan Uji Riksa Disnaker untuk pabrik di KIK Kendal, Kawasan Industri Wijaya Kusuma, dan gedung perkantoran Semarang.",
+          "Perawatan berkala dan pengukuran grounding untuk pabrik di KIK Kendal, Kawasan Industri Wijaya Kusuma, dan gedung perkantoran Semarang.",
           "Instalasi CCTV IP Camera / Analog HD, Access Door, dan pemeliharaan berkala."
         ],
       },
@@ -373,7 +373,7 @@ export const BLOG_POSTS: BlogPost[] = [
     localFaq: [
       {
         q: "Apakah DK TEKNIK melayani proyek skala pabrik di Kawasan Industri Kendal dan Semarang?",
-        a: "Ya, kami melayani mulai dari survei teknis, penyusunan penawaran transparan, instalasi tiang/tower dan grounding, uji Earth Tester, hingga pengurusan sertifikasi Disnaker.",
+        a: "Ya, kami melayani mulai dari survei teknis, penyusunan penawaran transparan, instalasi tiang/tower dan grounding, uji Earth Tester, hingga garansi pemasangan.",
       },
     ],
     whatsappText:
@@ -400,7 +400,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "pasang CCTV Jogja",
     ],
     excerpt:
-      "Solusi pemasangan penangkal petir standar SNI, grounding terukur untuk tanah vulkanik/berbatu, sertifikasi Disnaker, dan instalasi CCTV rapi untuk bangunan di Yogyakarta dan sekitarnya.",
+      "Solusi pemasangan penangkal petir standar SNI, grounding terukur untuk tanah vulkanik/berbatu, uji Earth Tester, dan instalasi CCTV rapi untuk bangunan di Yogyakarta dan sekitarnya.",
     publishedAt: "2026-12-09",
     readTime: "5 menit baca",
     coverImage: "/images/earth-tester-160.webp",
@@ -421,7 +421,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           "Penangkal Petir Konvensional (Splitzen) untuk rumah tinggal, homestay, kos eksklusif, dan villa di Sleman maupun Bantul.",
           "Penangkal Petir Elektrostatis Radius (Kurn, Viking, Thomas, Flash Vectron) untuk hotel, kampus, rumah sakit, mall, dan gedung perkantoran.",
-          "Pengurusan Sertifikasi / Uji Riksa Disnaker bagi gedung publik dan perhotelan.",
+          "Pengukuran tahanan tanah Digital Earth Tester serta perawatan berkala bagi gedung publik dan perhotelan.",
           "Instalasi CCTV rapi (Hikvision, Dahua, Ezviz, HiLook) tanpa merusak estetika interior hotel, kafe, maupun rumah."
         ],
       },
@@ -447,7 +447,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Spesialis Penangkal Petir Cilacap & Kawasan Industri Pesisir Selatan",
     metaTitle: "Kontraktor Penangkal Petir Cilacap & Purwokerto",
     metaDescription:
-      "Jasa pasang penangkal petir Cilacap (Kroya, Maos, Majenang, Purwokerto). Elektrostatis radius, grounding Earth Tester, Disnaker & CCTV.",
+      "Jasa pasang penangkal petir Cilacap (Kroya, Maos, Majenang, Purwokerto). Elektrostatis radius, grounding Earth Tester & CCTV.",
     keywords: [
       "spesialis penangkal petir Cilacap",
       "jasa pasang penangkal petir Cilacap",
@@ -466,7 +466,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Risiko Petir Tinggi di Wilayah Pesisir Selatan Cilacap",
         paragraphs: [
           "Cilacap merupakan salah satu pusat industri dan pelabuhan penting di selatan Jawa Tengah. Paparan langsung Samudra Hindia serta keberadaan tangki penyimpanan, pabrik, gudang logistik, dan gedung operasional menjadikan sistem penangkal petir beserta grounding yang presisi sebagai kebutuhan keselamatan vital.",
-          "DK TEKNIK melayani pemasangan penangkal petir baru, pengecekan berkala, perbaikan grounding, hingga pengurusan dokumen kelayakan K3 Disnaker untuk seluruh area Cilacap dan Banyumas/Purwokerto."
+          "DK TEKNIK melayani pemasangan penangkal petir baru, pengecekan berkala, perbaikan grounding, serta pengujian Earth Tester terukur untuk seluruh area Cilacap dan Banyumas/Purwokerto."
         ],
       },
       {
@@ -489,7 +489,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     whatsappText:
-      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nSaya ingin berkonsultasi mengenai pemasangan penangkal petir / Uji Riksa Disnaker / CCTV untuk area Cilacap. Terima kasih.",
+      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nSaya ingin berkonsultasi mengenai pemasangan penangkal petir / grounding / CCTV untuk area Cilacap. Terima kasih.",
   },
   {
     slug: "spesialis-penangkal-petir-jakarta",
@@ -501,7 +501,7 @@ export const BLOG_POSTS: BlogPost[] = [
     lat: -6.2088,
     lng: 106.8456,
     title: "Spesialis Penangkal Petir Jakarta: Gedung, Pabrik, Ruko & Rumah",
-    metaTitle: "Kontraktor Penangkal Petir Jakarta SNI & Disnaker",
+    metaTitle: "Kontraktor Penangkal Petir Jakarta Standar SNI",
     metaDescription:
       "Kontraktor penangkal petir Jakarta (Pusat, Selatan, Timur, Barat, Utara). Pasang elektrostatis Kurn/Viking/Thomas, uji Earth Tester & CCTV.",
     keywords: [
@@ -509,10 +509,10 @@ export const BLOG_POSTS: BlogPost[] = [
       "jasa pasang penangkal petir Jakarta",
       "kontraktor penangkal petir Jakarta",
       "jasa penangkal petir terdekat Jakarta",
-      "uji riksa disnaker penangkal petir Jakarta",
+      "perbaikan grounding Jakarta",
     ],
     excerpt:
-      "Melayani pemasangan, perawatan, bongkar pasang tiang, pengukuran grounding Earth Tester, dan pengurusan Uji Riksa Disnaker untuk gedung, perkantoran, dan perumahan di seluruh DKI Jakarta.",
+      "Melayani pemasangan, perawatan, bongkar pasang tiang, pengukuran grounding Earth Tester, dan instalasi CCTV untuk gedung, perkantoran, dan perumahan di seluruh DKI Jakarta.",
     publishedAt: "2026-12-08",
     readTime: "5 menit baca",
     coverImage: "/images/hero-bg.webp",
@@ -521,7 +521,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Proteksi Petir Wajib untuk Gedung Bertingkat dan Kawasan Padat Jakarta",
         paragraphs: [
-          "Di seluruh wilayah Jakarta (Pusat, Selatan, Timur, Barat, dan Utara), kepadatan gedung bertingkat, ruko komersial, rumah mewah, hingga kawasan pergudangan memerlukan instalasi penyalur petir yang bukan hanya terpasang, melainkan lolos uji tahanan tanah dan memenuhi persyaratan K3 Disnaker.",
+          "Di seluruh wilayah Jakarta (Pusat, Selatan, Timur, Barat, dan Utara), kepadatan gedung bertingkat, ruko komersial, rumah mewah, hingga kawasan pergudangan memerlukan instalasi penyalur petir yang bukan hanya terpasang, melainkan lolos uji tahanan tanah dan memenuhi standar keamanan SNI.",
           "DK TEKNIK melayani pengerjaan proyek penangkal petir dan instalasi CCTV ke seluruh Indonesia termasuk Jabodetabek dengan tim teknisi berpengalaman sejak 2015."
         ],
       },
@@ -534,7 +534,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Instalasi Penangkal Petir Elektrostatis (Kurn, Viking, Thomas, Flash Vectron) dan Konvensional Splitzen tembaga.",
           "Bongkar pasang tiang / tower penangkal petir pada rooftop gedung maupun pergudangan.",
           "Pengukuran nilai resistansi grounding menggunakan Digital Earth Tester serta perbaikan sistem lama.",
-          "Pengurusan Sertifikasi / Uji Riksa Disnaker untuk kebutuhan audit keselamatan gedung.",
+          "Inspeksi berkala, perbaikan grounding, serta uji tahanan tanah Digital Earth Tester.",
           "Instalasi CCTV 2 hingga 16 Channel (Analog / IP Camera / Wireless) beserta setting pantauan online HP dan PC."
         ],
       },
@@ -558,7 +558,7 @@ export const BLOG_POSTS: BlogPost[] = [
     lat: -6.2383,
     lng: 106.9756,
     title: "Spesialis Penangkal Petir Bekasi: Pabrik, Gudang & Perumahan",
-    metaTitle: "Jasa Penangkal Petir Bekasi & MM2100 SNI Disnaker",
+    metaTitle: "Jasa Penangkal Petir Bekasi & MM2100 Standar SNI",
     metaDescription:
       "Jasa pasang penangkal petir Bekasi (Tambun, Cibitung, MM2100, Narogong) & instalasi CCTV bergaransi. Material original SNI & uji Earth Tester.",
     keywords: [
@@ -569,7 +569,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "pasang CCTV Bekasi",
     ],
     excerpt:
-      "Kontraktor pemasangan penangkal petir elektrostatis radius, splitzen konvensional, grounding terukur, Uji Riksa Disnaker, dan instalasi CCTV untuk wilayah Kota dan Kabupaten Bekasi.",
+      "Kontraktor pemasangan penangkal petir elektrostatis radius, splitzen konvensional, grounding terukur, uji Earth Tester, dan instalasi CCTV untuk wilayah Kota dan Kabupaten Bekasi.",
     publishedAt: "2026-12-08",
     readTime: "5 menit baca",
     coverImage: "/images/systems-bg.webp",
@@ -590,7 +590,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Pilihan lengkap head terminal elektrostatis original: Kurn, Viking, Thomas, dan Flash Vectron.",
           "Sistem konvensional Splitzen tembaga ekonomis untuk rumah tinggal dan ruko di perumahan Bekasi.",
           "Pembuatan grounding baru, bak kontrol, dan pengukuran resmi menggunakan Digital Earth Tester.",
-          "Pengurusan Sertifikasi Uji Riksa Disnaker bagi perusahaan dan pabrik.",
+          "Maintenance rutin, perbaikan grounding, dan pengujian Earth Tester bagi perusahaan dan pabrik.",
           "Instalasi Paket CCTV Hikvision, Dahua, Ezviz, HiLook serta Access Door dan alarm."
         ],
       },
@@ -602,7 +602,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     whatsappText:
-      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nSaya ingin berkonsultasi mengenai pemasangan penangkal petir / Uji Riksa Disnaker / CCTV di wilayah Bekasi. Terima kasih.",
+      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nSaya ingin berkonsultasi mengenai pemasangan penangkal petir / grounding / CCTV di wilayah Bekasi. Terima kasih.",
   },
   {
     slug: "spesialis-penangkal-petir-cikarang",
@@ -616,16 +616,16 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Spesialis Penangkal Petir Cikarang (Jababeka, EJIP & Delta Silicon)",
     metaTitle: "Kontraktor Penangkal Petir Cikarang & Jababeka",
     metaDescription:
-      "Kontraktor penangkal petir Cikarang (Jababeka, EJIP, Delta Silicon, Deltamas). Elektrostatis radius, Earth Tester, Uji Riksa Disnaker & CCTV.",
+      "Kontraktor penangkal petir Cikarang (Jababeka, EJIP, Delta Silicon, Deltamas). Elektrostatis radius, Earth Tester, perbaikan grounding & CCTV.",
     keywords: [
       "spesialis penangkal petir Cikarang",
       "kontraktor penangkal petir Jababeka EJIP",
       "jasa pasang penangkal petir Cikarang",
-      "uji riksa disnaker penangkal petir Cikarang",
+      "perbaikan grounding Cikarang",
       "pasang CCTV pabrik Cikarang",
     ],
     excerpt:
-      "Melayani instalasi penangkal petir elektrostatis radius luas, bongkar pasang tiang/tower, perbaikan grounding Earth Tester, dan Uji Riksa Disnaker bagi pabrik di Cikarang hingga Karawang.",
+      "Melayani instalasi penangkal petir elektrostatis radius luas, bongkar pasang tiang/tower, perbaikan grounding Earth Tester, dan instalasi CCTV bagi pabrik di Cikarang hingga Karawang.",
     publishedAt: "2026-12-07",
     readTime: "5 menit baca",
     coverImage: "/images/kurn-r150.webp",
@@ -634,8 +634,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Standar K3 Penyalur Petir untuk Kawasan Industri Cikarang",
         paragraphs: [
-          "Kawasan industri besar di Cikarang seperti Jababeka, EJIP, Hyundai, Lippo Cikarang, Delta Silicon, GIIC Deltamas, hingga koridor Karawang mewajibkan setiap bangunan pabrik dan gudang memiliki sistem proteksi petir yang berfungsi baik dan tersertifikasi Uji Riksa Disnaker.",
-          "DK TEKNIK menangani seluruh siklus pekerjaan mulai dari perencanaan titik pasang, pemilihan head terminal radius sesuai luas lahan, pemasangan tiang dan konduktor, uji tahanan tanah Digital Earth Tester, hingga kelengkapan sertifikasi Disnaker."
+          "Kawasan industri besar di Cikarang seperti Jababeka, EJIP, Hyundai, Lippo Cikarang, Delta Silicon, GIIC Deltamas, hingga koridor Karawang mewajibkan setiap bangunan pabrik dan gudang memiliki sistem proteksi petir yang berfungsi baik dan memenuhi standar keselamatan SNI.",
+          "DK TEKNIK menangani seluruh siklus pekerjaan mulai dari perencanaan titik pasang, pemilihan head terminal radius sesuai luas lahan, pemasangan tiang dan konduktor, hingga uji tahanan tanah Digital Earth Tester."
         ],
       },
       {
@@ -647,7 +647,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Pemasangan Penangkal Petir Elektrostatis Radius (Kurn R.85 / R.150, Viking, Thomas, Flash Vectron).",
           "Bongkar pasang tiang / tower penangkal petir dan perbaikan sistem grounding lama yang nilai Ohm-nya naik.",
           "Pengukuran resmi nilai tahanan tanah menggunakan Digital Earth Tester.",
-          "Pengurusan perpanjangan maupun penerbitan baru Sertifikasi / Uji Riksa Disnaker.",
+          "Pengecekan berkala, bongkar pasang tiang, dan perbaikan grounding pabrik.",
           "Pemasangan CCTV 8 hingga 16 Channel (IP Camera / Analog HD), Access Door, dan mesin absensi pabrik."
         ],
       },
@@ -655,11 +655,11 @@ export const BLOG_POSTS: BlogPost[] = [
     localFaq: [
       {
         q: "Apakah DK TEKNIK menangani perawatan tahunan dan cek ulang grounding pabrik di Jababeka atau Deltamas?",
-        a: "Ya, kami melayani pengecekan berkala, pengukuran ulang Earth Tester, perbaikan koneksi kabel BC/bak kontrol, hingga pendampingan Uji Riksa Disnaker.",
+        a: "Ya, kami melayani pengecekan berkala, pengukuran ulang Earth Tester, perbaikan koneksi kabel BC/bak kontrol, hingga perawatan sistem CCTV pabrik.",
       },
     ],
     whatsappText:
-      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nPerusahaan kami membutuhkan jasa pemasangan penangkal petir / Uji Riksa Disnaker / CCTV di kawasan Cikarang. Mohon informasi penawarannya. Terima kasih.",
+      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nPerusahaan kami membutuhkan jasa pemasangan penangkal petir / grounding / CCTV di kawasan Cikarang. Mohon informasi penawarannya. Terima kasih.",
   },
   {
     slug: "spesialis-penangkal-petir-bandung-surabaya",
@@ -673,7 +673,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Kontraktor Penangkal Petir Bandung, Cirebon, Surabaya & Seluruh Indonesia",
     metaTitle: "Kontraktor Penangkal Petir Bandung & Surabaya",
     metaDescription:
-      "Layanan proyek pemasangan penangkal petir elektrostatis, grounding Earth Tester, Disnaker, dan instalasi CCTV untuk Bandung hingga Surabaya.",
+      "Layanan proyek pemasangan penangkal petir elektrostatis, grounding Earth Tester, dan instalasi CCTV untuk Bandung hingga Surabaya.",
     keywords: [
       "spesialis penangkal petir Bandung",
       "spesialis penangkal petir Surabaya",
@@ -728,7 +728,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Cara Memilih Jasa Penangkal Petir Terdekat yang Terukur & Standar SNI",
     metaTitle: "Jasa Penangkal Petir Terdekat Standar SNI & Earth Tester",
     metaDescription:
-      "Mencari jasa penangkal petir terdekat? Pelajari 5 syarat kontraktor SNI: material original, uji Earth Tester < 5 Ohm, garansi, dan Disnaker.",
+      "Mencari jasa penangkal petir terdekat? Pelajari syarat kontraktor SNI: material original, uji Earth Tester < 5 Ohm, pemasangan rapi, dan garansi resmi.",
     keywords: [
       "jasa penangkal petir terdekat",
       "tukang penangkal petir terdekat",
@@ -760,7 +760,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Menggunakan merk original dan material standar SNI (seperti Kurn, Viking, Thomas, Flash Vectron, serta konduktor tembaga asli).",
           "Membuktikan nilai resistansi grounding langsung di depan Anda menggunakan alat Digital Earth Tester (standar SNI di bawah 5 Ohm, ideal mendekati 1 Ohm).",
           "Memberikan rincian biaya transparan dan garansi pekerjaan maupun produk.",
-          "Mampu menangani perawatan berkala, perbaikan instalasi lama, serta pengurusan Sertifikasi Uji Riksa Disnaker bila bangunan bersifat komersial atau industri."
+          "Mampu menangani perawatan berkala, perbaikan instalasi lama, serta pengujian ulang tahanan tanah menggunakan Digital Earth Tester."
         ],
       },
       {
@@ -839,13 +839,13 @@ export const BLOG_POSTS: BlogPost[] = [
     province: "Panduan Anggaran & Teknis",
     regionGroup: "panduan",
     regionLabel: "Panduan Teknis",
-    subAreas: ["Rumah Tinggal", "Ruko & Kantor", "Gudang & Pabrik", "Sertifikasi Disnaker"],
+    subAreas: ["Rumah Tinggal", "Ruko & Kantor", "Gudang & Pabrik", "Grounding SNI"],
     lat: -6.91267,
     lng: 109.54204,
     title: "Faktor Penentu Biaya Pasang Penangkal Petir Rumah, Gedung & Pabrik",
     metaTitle: "Biaya Pasang Penangkal Petir Rumah & Pabrik SNI",
     metaDescription:
-      "Pelajari faktor penentu biaya pasang penangkal petir konvensional Splitzen vs elektrostatis radius, kabel BC, grounding Earth Tester & Disnaker.",
+      "Pelajari faktor penentu biaya pasang penangkal petir konvensional Splitzen vs elektrostatis radius, kabel BC, dan grounding Earth Tester.",
     keywords: [
       "biaya pasang penangkal petir",
       "harga pemasangan penangkal petir rumah",
@@ -877,7 +877,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Panjang & Ukuran Kabel Konduktor (BC): Makin tinggi bangunan dan makin jauh jarak dari atap ke bak kontrol grounding, makin panjang kabel Bare Copper (BC) dan pipa pelindung yang dibutuhkan.",
           "Ketinggian Tiang / Tower Penyangga: Pemasangan tiang pipa galvanis tinggi dengan kawat seling penguat pada atap gudang atau menara membutuhkan pekerjaan mekanikal ekstra.",
           "Kedalaman Pengeboran & Kondisi Tanah Grounding: Tanah berbatu atau kering kadang memerlukan penambahan batang tembaga (copper rod) agar nilai tahanan tanah memenuhi standar SNI di bawah 5 Ohm.",
-          "Kebutuhan Uji Riksa Disnaker: Untuk gedung komersial dan pabrik, pengurusan sertifikasi kelayakan operasi K3 Disnaker menjadi bagian terpisah atau paket terpadu sesuai kebutuhan perusahaan."
+          "Skala Proteksi & Radius: Untuk gedung atau pabrik yang luas, jumlah tiang, tinggi monopole/tower, dan radius head terminal disesuaikan agar seluruh area terlindungi."
         ],
       },
       {
@@ -950,61 +950,6 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     whatsappText:
       "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nSaya ingin berkonsultasi mengenai pengukuran Earth Tester dan perbaikan sistem grounding bangunan kami. Terima kasih.",
-  },
-  {
-    slug: "syarat-pengurusan-sertifikasi-uji-riksa-disnaker-petir",
-    city: "Seluruh Indonesia",
-    province: "Panduan K3 & Legalitas",
-    regionGroup: "panduan",
-    regionLabel: "Panduan Teknis",
-    subAreas: ["Uji Riksa Disnaker", "K3 Pabrik & Gedung", "Sertifikat Penyalur Petir", "Inspeksi Berkala"],
-    lat: -6.91267,
-    lng: 109.54204,
-    title: "Syarat & Alur Pengurusan Sertifikasi Uji Riksa Disnaker Penyalur Petir",
-    metaTitle: "Syarat Sertifikasi Uji Riksa Disnaker Penangkal Petir",
-    metaDescription:
-      "Panduan syarat dokumen, inspeksi fisik, uji grounding Earth Tester, dan alur penerbitan surat kelayakan K3 Uji Riksa Disnaker penyalur petir.",
-    keywords: [
-      "uji riksa disnaker penangkal petir",
-      "syarat sertifikasi penangkal petir disnaker",
-      "izin disnaker penyalur petir pabrik",
-      "perpanjangan riksa uji penangkal petir",
-    ],
-    excerpt:
-      "Gedung bertingkat, pabrik, rumah sakit, dan fasilitas publik wajib memiliki pengesahan kelayakan K3 penyalur petir. Simak persyaratan dan tahapan pengurusan Uji Riksa Disnaker.",
-    publishedAt: "2026-12-12",
-    readTime: "5 menit baca",
-    coverImage: "/images/edu-uji-riksa-disnaker.webp",
-    coverAlt: "Inspeksi K3 tiang penyalur petir di atap pabrik industri untuk kelengkapan Uji Riksa Disnaker",
-    sections: [
-      {
-        heading: "Mengapa Bangunan Komersial & Industri Memerlukan Uji Riksa Disnaker",
-        paragraphs: [
-          "Sesuai peraturan keselamatan dan kesehatan kerja (K3) di Indonesia, instalasi penyalur petir pada tempat kerja seperti pabrik, gudang industri, gedung perkantoran, hotel, dan rumah sakit harus diperiksa dan diuji kelayakannya secara berkala.",
-          "Dokumen hasil Uji Riksa Disnaker menjadi bukti kepatuhan hukum perusahaan saat audit keselamatan kerja maupun inspeksi operasional."
-        ],
-      },
-      {
-        heading: "Tahapan & Kelengkapan yang Diperiksa",
-        paragraphs: [
-          "Sebelum pengesahan diterbitkan, ada beberapa aspek teknis dan administratif yang dipastikan memenuhi syarat:"
-        ],
-        bullets: [
-          "Pemeriksaan Fisik Instalasi: Pengecekan kondisi head terminal di puncak bangunan, kekokohan tiang/tower dan kawat seling, serta keutuhan kabel penghantar hingga ke tanah.",
-          "Pengukuran Nilai Tahanan Grounding: Nilai resistansi pembumian diukur menggunakan Earth Tester dan harus memenuhi batas aman standar SNI.",
-          "Kelengkapan Data Bangunan & Gambar Jalur: Data spesifikasi perangkat, denah penempatan tiang, serta jalur kabel konduktor menuju bak kontrol.",
-          "Perbaikan Awal Sebelum Riksa: Jika ditemukan koneksi berkarat atau nilai Ohm melebihi ambang aman, perbaikan dilakukan terlebih dahulu sebelum pengujian resmi."
-        ],
-      },
-    ],
-    localFaq: [
-      {
-        q: "Apakah DK TEKNIK bisa membantu pengurusan Uji Riksa Disnaker sekaligus perbaikan instalasi lama?",
-        a: "Bisa. Tim kami dapat mengecek kondisi penangkal petir yang sudah ada, memperbaiki nilai grounding bila perlu, lalu mendampingi proses sertifikasi hingga terbit.",
-      },
-    ],
-    whatsappText:
-      "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nPerusahaan kami ingin berkonsultasi mengenai persyaratan dan pengurusan Sertifikasi / Uji Riksa Disnaker untuk instalasi penangkal petir. Terima kasih.",
   },
   {
     slug: "perbedaan-cctv-ip-camera-vs-analog-hd",

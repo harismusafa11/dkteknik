@@ -25,7 +25,7 @@ export function FaqSection() {
             <RevealBlock delay={0.1}>
               <p className="mt-4 text-base text-[#334155] leading-relaxed">
                 Jawaban singkat mengenai pemilihan sistem penangkal petir, standar nilai
-                grounding, Uji Riksa Disnaker, pemantauan CCTV online, dan jangkauan proyek.
+                grounding, pemantauan CCTV online, dan jangkauan proyek.
               </p>
             </RevealBlock>
           </div>

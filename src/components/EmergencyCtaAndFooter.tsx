@@ -42,7 +42,7 @@ export function EmergencyCtaAndFooter() {
               </MaskedHeading>
               <RevealBlock delay={0.1}>
                 <p className="mt-4 text-base sm:text-lg text-slate-200 leading-relaxed">
-                  Mulai dari pemasangan baru, perbaikan grounding, pengurusan Uji Riksa Disnaker,
+                  Mulai dari pemasangan baru, perbaikan grounding, pengukuran Earth Tester,
                   hingga instalasi dan perawatan CCTV. Hubungi tim DK TEKNIK langsung untuk
                   konsultasi dan penawaran proyek Anda.
                 </p>
@@ -119,8 +119,8 @@ export function EmergencyCtaAndFooter() {
               />
               <p className="text-sm text-slate-300 leading-relaxed max-w-sm">
                 Spesialis pemasangan penangkal petir konvensional dan elektrostatis, sistem
-                grounding terukur Earth Tester, Uji Riksa Disnaker, serta instalasi CCTV
-                sejak {SITE_INFO.foundedYear}.
+                grounding terukur Earth Tester, serta instalasi CCTV sejak{" "}
+                {SITE_INFO.foundedYear}.
               </p>
               <address className="not-italic text-sm text-slate-300">
                 <span className="font-semibold text-white">Workshop:</span>{" "}

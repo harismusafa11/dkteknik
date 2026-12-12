@@ -76,7 +76,7 @@ export function buildGlobalSchemaGraph() {
         url: SITE_URL,
         image: [OG_IMAGE_URL, `${SITE_URL}/images/kurn-r150.webp`, `${SITE_URL}/images/earth-tester-068.webp`],
         logo: LOGO_URL,
-        description: `${SITE_INFO.tagline}. Spesialis jasa pemasangan penangkal petir konvensional dan elektrostatis (Kurn, Viking, Thomas, Flash Vectron), sistem grounding terukur Earth Tester, Uji Riksa Disnaker, serta instalasi CCTV (Hikvision, Dahua, Ezviz, HiLook) sejak ${SITE_INFO.foundedYear}.`,
+        description: `${SITE_INFO.tagline}. Spesialis jasa pemasangan penangkal petir konvensional dan elektrostatis (Kurn, Viking, Thomas, Flash Vectron), sistem grounding terukur Earth Tester, serta instalasi CCTV (Hikvision, Dahua, Ezviz, HiLook) sejak ${SITE_INFO.foundedYear}.`,
         telephone: "+6285222988400",
         email: SITE_INFO.email,
         foundingDate: String(SITE_INFO.foundedYear),
@@ -129,16 +129,6 @@ export function buildGlobalSchemaGraph() {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Pengurusan Sertifikasi / Uji Riksa Penyalur Petir Disnaker",
-                serviceType: "Sertifikasi K3 Penyalur Petir",
-                provider: { "@id": LOCAL_BUSINESS_ID },
-                areaServed: "Indonesia",
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Service",
                 name: "Jasa Pemasangan & Perbaikan CCTV (2, 4, 8, 16 Channel), Wireless, Access Door & Alarm",
                 serviceType: "Instalasi CCTV & Sistem Keamanan",
                 provider: { "@id": LOCAL_BUSINESS_ID },
@@ -175,7 +165,7 @@ export function buildHomeSchemaGraph() {
         url: SITE_URL,
         name: `${SITE_INFO.brandName} | Jasa Penangkal Petir SNI & Instalasi CCTV`,
         description:
-          "Jasa pemasangan penangkal petir SNI (konvensional & elektrostatis), grounding uji Earth Tester, Uji Riksa Disnaker, dan instalasi CCTV rapi sejak 2015.",
+          "Jasa pemasangan penangkal petir SNI (konvensional & elektrostatis), grounding uji Earth Tester, dan instalasi CCTV rapi sejak 2015.",
         inLanguage: "id-ID",
         isPartOf: { "@id": WEBSITE_ID },
         about: { "@id": LOCAL_BUSINESS_ID },

@@ -102,8 +102,8 @@ export function HeroSection() {
             className="mt-6 text-base sm:text-lg text-slate-200 leading-relaxed max-w-xl"
           >
             Mulai dari penangkal petir konvensional dan elektrostatis radius, perbaikan grounding
-            teruji Earth Tester, pengurusan Uji Riksa Disnaker, hingga paket CCTV 2 sampai 16
-            channel. Dikerjakan teknisi berpengalaman sejak 2015 dengan garansi resmi.
+            teruji Earth Tester, hingga paket CCTV 2 sampai 16 channel. Dikerjakan teknisi
+            berpengalaman sejak 2015 dengan garansi resmi.
           </motion.p>
 
           <motion.div

@@ -73,8 +73,8 @@ export default function BlogIndexPage() {
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
               Panduan teknis pemilihan sistem konvensional vs elektrostatis, uji Earth Tester,
-              sertifikasi Disnaker, serta informasi layanan terdekat {SITE_INFO.brandName} di
-              berbagai kota dan kawasan industri di Indonesia.
+              serta informasi layanan terdekat {SITE_INFO.brandName} di berbagai kota dan
+              kawasan industri di Indonesia.
             </p>
           </div>
         </section>

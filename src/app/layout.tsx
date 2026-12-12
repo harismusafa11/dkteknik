@@ -29,7 +29,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 
 const HOME_TITLE = `${SITE_INFO.brandName} | Jasa Penangkal Petir SNI & Instalasi CCTV`;
 const HOME_DESCRIPTION =
-  "Jasa pemasangan penangkal petir SNI (konvensional & elektrostatis), grounding uji Earth Tester, Disnaker, dan instalasi CCTV rapi sejak 2015 di Indonesia.";
+  "Jasa pemasangan penangkal petir SNI (konvensional & elektrostatis), grounding uji Earth Tester, dan instalasi CCTV rapi sejak 2015 di Indonesia.";
 
 const gscVerification = process.env.NEXT_PUBLIC_GSC_VERIFICATION || undefined;
 const bingVerification = process.env.NEXT_PUBLIC_BING_VERIFICATION || undefined;
@@ -51,7 +51,6 @@ export const metadata: Metadata = {
     "kontraktor penangkal petir",
     "spesialis penangkal petir",
     "instalasi grounding penangkal petir",
-    "uji riksa disnaker penangkal petir",
     "jasa pemasangan CCTV",
     "instalasi CCTV rumah dan kantor",
     "penangkal petir Pemalang Pekalongan Batang",

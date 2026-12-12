@@ -12,10 +12,6 @@ import {
 } from "./MotionPrimitives";
 
 export function LightningComparisonSection() {
-  const waDisnakerHref = buildWhatsAppUrl(
-    "Selamat pagi/siang/malam Tim DK TEKNIK,\n\nKami membutuhkan konsultasi terkait pengurusan Sertifikasi / Uji Riksa Disnaker untuk sistem penyalur petir bangunan kami. Mohon informasi persyaratan dan estimasinya. Terima kasih."
-  );
-
   return (
     <section
       id="sistem-petir"
@@ -128,33 +124,6 @@ export function LightningComparisonSection() {
             </ScrollScrubBlock>
           ))}
         </div>
-
-        {/* Integrated Disnaker Certification Technical Banner */}
-        <RevealBlock delay={0.18} className="mt-8">
-          <div className="rounded-lg border border-[#fdaf00]/45 bg-[#001e48]/95 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-            <div className="max-w-2xl">
-              <p className="font-mono text-xs font-semibold text-[#fdaf00]">
-                LEGALITAS K3 &amp; KELAYAKAN OPERASI BANGUNAN
-              </p>
-              <h3 className="mt-1.5 text-xl sm:text-2xl font-bold text-white">
-                Butuh Pengurusan Sertifikasi Uji Riksa Disnaker untuk Gedung atau Pabrik?
-              </h3>
-              <p className="mt-2 text-sm sm:text-base text-slate-200 leading-relaxed">
-                Untuk gedung perkantoran, pabrik, rumah sakit, dan fasilitas komersial, DK TEKNIK
-                melayani pengurusan dokumen kelayakan K3 instalasi penyalur petir (Disnaker)
-                lengkap dengan hasil uji tahanan tanah Earth Tester.
-              </p>
-            </div>
-            <a
-              href={waDisnakerHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[50px] shrink-0 items-center justify-center rounded bg-white px-6 py-3 text-sm sm:text-base font-bold text-[#001e48] transition-colors hover:bg-[#fdaf00]"
-            >
-              Tanya Persyaratan Disnaker
-            </a>
-          </div>
-        </RevealBlock>
       </div>
     </section>
   );
