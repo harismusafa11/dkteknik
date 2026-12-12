@@ -22,7 +22,7 @@ export function WorkProcessSection() {
   const lineScaleY = useTransform(smoothProgress, [0, 1], [0, 1]);
 
   return (
-    <section id="alur-kerja" className="bg-white py-20 sm:py-24 lg:py-28 border-b border-[#dbe3ee]">
+    <section id="alur-kerja" className="overflow-x-clip bg-white py-20 sm:py-24 lg:py-28 border-b border-[#dbe3ee]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           {/* Left Sticky Context */}

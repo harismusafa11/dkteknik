@@ -104,7 +104,7 @@ export function BrandsAndGallerySection() {
   return (
     <section
       id="dokumentasi"
-      className="bg-[#f7f9fc] py-16 sm:py-20 lg:py-24 border-b border-[#dbe3ee]"
+      className="overflow-x-clip bg-[#f7f9fc] py-16 sm:py-20 lg:py-24 border-b border-[#dbe3ee]"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Unified Portfolio & Technical Field Documentation */}

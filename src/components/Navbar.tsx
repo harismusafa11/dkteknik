@@ -51,7 +51,7 @@ export function Navbar({ solid = false }: NavbarProps) {
             : "bg-[#001e48]/70 border-b border-white/15"
         }`}
       >
-        <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex h-[68px] sm:h-[74px] max-w-7xl items-center justify-between gap-2 px-3.5 sm:px-6 lg:px-8">
           <Link
             href="/"
             aria-label={`${SITE_INFO.brandName} Beranda`}
@@ -60,7 +60,7 @@ export function Navbar({ solid = false }: NavbarProps) {
             <img
               src={scrolled ? "/images/logo-light.webp" : "/images/logo-dark.webp"}
               alt={`${SITE_INFO.brandName} - ${SITE_INFO.tagline}`}
-              className="h-10 sm:h-11 w-auto object-contain"
+              className="h-9 sm:h-11 w-auto object-contain"
               width={166}
               height={55}
             />
@@ -98,7 +98,7 @@ export function Navbar({ solid = false }: NavbarProps) {
             onClick={() => setMenuOpen((prev) => !prev)}
             aria-expanded={menuOpen}
             aria-controls="mobile-nav-drawer"
-            className={`lg:hidden inline-flex min-h-[44px] min-w-[82px] items-center justify-center gap-2 rounded border px-3.5 py-2 text-sm font-semibold transition-colors ${
+            className={`lg:hidden inline-flex min-h-[42px] sm:min-h-[44px] min-w-[76px] sm:min-w-[82px] shrink-0 items-center justify-center gap-1.5 sm:gap-2 whitespace-nowrap rounded border px-3 sm:px-3.5 py-2 text-sm font-semibold transition-colors ${
               scrolled
                 ? "border-[#001e48]/25 text-[#001e48] bg-white hover:bg-[#f0f4fa]"
                 : "border-white/35 text-white bg-[#001e48]/50 hover:bg-white/10"
@@ -145,32 +145,32 @@ export function Navbar({ solid = false }: NavbarProps) {
             className="absolute inset-0 bg-[#071429]/75"
             onClick={() => setMenuOpen(false)}
           />
-          <div className="absolute top-0 right-0 bottom-0 w-[min(86vw,340px)] bg-[#001e48] text-white flex flex-col justify-between p-6 shadow-2xl overflow-y-auto">
+          <div className="absolute top-0 right-0 bottom-0 w-[min(86vw,340px)] max-h-[100dvh] bg-[#001e48] text-white flex flex-col justify-between p-4 sm:p-6 pb-[max(1rem,env(safe-area-inset-bottom))] shadow-2xl overflow-y-auto">
             <div>
-              <div className="flex items-center justify-between pb-5 border-b border-white/15">
+              <div className="flex items-center justify-between pb-3.5 sm:pb-5 border-b border-white/15">
                 <img
                   src="/images/logo-dark.webp"
                   alt={SITE_INFO.brandName}
                   width={140}
                   height={46}
-                  className="h-9 w-auto object-contain"
+                  className="h-8 sm:h-9 w-auto object-contain"
                 />
                 <button
                   type="button"
                   onClick={() => setMenuOpen(false)}
-                  className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded border border-white/25 px-3 text-sm font-semibold text-white hover:bg-white/10"
+                  className="inline-flex min-h-[40px] sm:min-h-[44px] min-w-[44px] items-center justify-center rounded border border-white/25 px-3 text-xs sm:text-sm font-semibold text-white hover:bg-white/10"
                 >
                   Tutup
                 </button>
               </div>
 
-              <nav aria-label="Menu mobile" className="mt-6 flex flex-col gap-1.5">
+              <nav aria-label="Menu mobile" className="mt-3.5 sm:mt-6 flex flex-col gap-0.5 sm:gap-1.5">
                 {NAV_LINKS.map((link) => (
                   <Link
                     key={link.href}
                     href={link.href}
                     onClick={() => setMenuOpen(false)}
-                    className="flex min-h-[46px] items-center justify-between rounded px-3 text-base font-semibold text-white hover:bg-white/10 hover:text-[#fdaf00]"
+                    className="flex min-h-[42px] sm:min-h-[46px] items-center justify-between rounded px-3 text-[15px] sm:text-base font-semibold text-white hover:bg-white/10 hover:text-[#fdaf00]"
                   >
                     <span>{link.label}</span>
                   </Link>
@@ -178,7 +178,7 @@ export function Navbar({ solid = false }: NavbarProps) {
               </nav>
             </div>
 
-            <div className="mt-8 border-t border-white/15 pt-5 space-y-3">
+            <div className="mt-4 sm:mt-8 border-t border-white/15 pt-3.5 sm:pt-5 space-y-2.5 sm:space-y-3">
               <p className="text-xs text-slate-300 leading-relaxed">
                 {SITE_INFO.address}
                 <br />
@@ -189,7 +189,7 @@ export function Navbar({ solid = false }: NavbarProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setMenuOpen(false)}
-                className="flex min-h-[48px] w-full items-center justify-center rounded bg-[#fdaf00] px-4 py-3 text-sm font-bold text-[#001e48]"
+                className="flex min-h-[44px] sm:min-h-[48px] w-full items-center justify-center whitespace-nowrap rounded bg-[#fdaf00] px-3.5 py-2.5 text-[13px] sm:text-sm font-bold text-[#001e48]"
               >
                 Hubungi Kami via WhatsApp
               </a>

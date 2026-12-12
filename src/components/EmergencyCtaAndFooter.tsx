@@ -298,7 +298,7 @@ export function EmergencyCtaAndFooter() {
       </footer>
 
       {/* Floating Circular Official WhatsApp Button with Tactile Sonar & Specular Hover Effect */}
-      <div className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40 group flex items-center gap-3">
+      <div className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-[max(1rem,env(safe-area-inset-right))] sm:bottom-6 sm:right-6 z-40 group flex items-center gap-3">
         <span
           aria-hidden="true"
           className="hidden sm:inline-flex items-center rounded-md bg-[#001e48] px-3.5 py-2 text-xs font-bold text-white shadow-lg border border-white/15 opacity-0 translate-x-3 pointer-events-none transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"
@@ -317,13 +317,13 @@ export function EmergencyCtaAndFooter() {
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           whileHover={prefersReduced ? undefined : { scale: 1.12, y: -4 }}
           whileTap={prefersReduced ? undefined : { scale: 0.93 }}
-          className="relative flex h-14 w-14 items-center justify-center rounded-full bg-[#25d366] shadow-[0_10px_28px_rgba(37,211,102,0.48)] ring-2 ring-white/90 transition-shadow duration-300 hover:shadow-[0_14px_36px_rgba(37,211,102,0.72)] hover:bg-[#1ebe5d]"
+          className="relative flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-[#25d366] shadow-[0_10px_28px_rgba(37,211,102,0.48)] ring-2 ring-white/90 transition-shadow duration-300 hover:shadow-[0_14px_36px_rgba(37,211,102,0.72)] hover:bg-[#1ebe5d]"
         >
           {/* Ambient sonar pulse ring (hover-amplified, smooth) */}
           {!prefersReduced && (
             <motion.span
               aria-hidden="true"
-              animate={{ scale: [1, 1.48], opacity: [0.5, 0] }}
+              animate={{ scale: [1, 1.32], opacity: [0.5, 0] }}
               transition={{ duration: 2.4, repeat: Infinity, ease: "easeOut" }}
               className="absolute inset-0 rounded-full border-2 border-[#25d366] pointer-events-none"
             />
